@@ -1,0 +1,81 @@
+{
+  "config": {
+    "n_way": 5,
+    "k_shot": 1,
+    "q_query": 5,
+    "epochs": 5,
+    "episodes": 30,
+    "val_episodes": 10,
+    "test_episodes": 20,
+    "lr": 0.001,
+    "dist_lambda": 0.1,
+    "inner_steps": 1,
+    "inner_lr": 0.01,
+    "seed": 42,
+    "device": "cpu",
+    "skip_maml": false,
+    "only": ""
+  },
+  "train_classes": [
+    "plum",
+    "nude",
+    "orange",
+    "pure_red",
+    "redbrown",
+    "beanpaste"
+  ],
+  "val_classes": [
+    "grapefruit"
+  ],
+  "test_classes": [
+    "milk_tea",
+    "caramel"
+  ],
+  "results": [
+    {
+      "name": "baseline",
+      "label": "Baseline 朴素ResNet12",
+      "use_calibration": false,
+      "use_adaptive_proto": false,
+      "best_val_acc": 1.0,
+      "test_acc": 0.5375,
+      "ckpt": "few_shot_cls/checkpoints/baseline.pth"
+    },
+    {
+      "name": "calib_only",
+      "label": "仅特征均值-方差校准",
+      "use_calibration": true,
+      "use_adaptive_proto": false,
+      "best_val_acc": 1.0,
+      "test_acc": 0.5625,
+      "ckpt": "few_shot_cls/checkpoints/calib_only.pth"
+    },
+    {
+      "name": "proto_only",
+      "label": "仅原型自适应更新",
+      "use_calibration": false,
+      "use_adaptive_proto": true,
+      "best_val_acc": 1.0,
+      "test_acc": 0.5875,
+      "ckpt": "few_shot_cls/checkpoints/proto_only.pth"
+    },
+    {
+      "name": "full",
+      "label": "完整方案(校准+自适应原型)",
+      "use_calibration": true,
+      "use_adaptive_proto": true,
+      "best_val_acc": 1.0,
+      "test_acc": 0.6125,
+      "ckpt": "few_shot_cls/checkpoints/full.pth"
+    },
+    {
+      "name": "maml",
+      "label": "MAML 元学习基线",
+      "use_calibration": null,
+      "use_adaptive_proto": null,
+      "best_val_acc": null,
+      "test_acc": 0.5950,
+      "ckpt": "few_shot_cls/checkpoints/maml.pth"
+    }
+  ]
+}

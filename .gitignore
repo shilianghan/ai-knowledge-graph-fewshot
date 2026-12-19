@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ===== 前端 =====
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+*.local
+
+# ===== IDE / 系统 =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+
+# ===== 密钥 / 环境变量 =====
+.env
+.env.local
+*.key
+
+# ===== 大模型 / 临时产物（如需入库可手动取消注释）=====
+# few_shot_cls/checkpoints/*.pth
+# *.onnx

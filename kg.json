@@ -1,0 +1,1487 @@
+[
+  {
+    "head": "MAC ruby woo",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC ruby woo",
+    "relation": "拥有细分类色号",
+    "tail": "正红"
+  },
+  {
+    "head": "MAC ruby woo",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "NARS dragon girl",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS dragon girl",
+    "relation": "拥有细分类色号",
+    "tail": "复古红"
+  },
+  {
+    "head": "NARS dragon girl",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "YSL小金条21",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL小金条21",
+    "relation": "拥有细分类色号",
+    "tail": "复古红"
+  },
+  {
+    "head": "YSL小金条21",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "YSL小金条21",
+    "relation": "适合肤色",
+    "tail": "橄榄皮"
+  },
+  {
+    "head": "兰蔻132",
+    "relation": "属于品牌",
+    "tail": "兰蔻"
+  },
+  {
+    "head": "兰蔻132",
+    "relation": "拥有细分类色号",
+    "tail": "正红"
+  },
+  {
+    "head": "兰蔻132",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "花西子M117",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子M117",
+    "relation": "拥有细分类色号",
+    "tail": "正红"
+  },
+  {
+    "head": "花西子M117",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "拥有细分类色号",
+    "tail": "正红"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "适合肤色",
+    "tail": "冷白皮"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "适用场景",
+    "tail": "重要晚宴"
+  },
+  {
+    "head": "迪奥999",
+    "relation": "妆效为",
+    "tail": "雾面感"
+  },
+  {
+    "head": "酵色103",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色103",
+    "relation": "拥有细分类色号",
+    "tail": "杏桃红"
+  },
+  {
+    "head": "酵色103",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "阿玛尼400",
+    "relation": "属于品牌",
+    "tail": "阿玛尼"
+  },
+  {
+    "head": "阿玛尼400",
+    "relation": "拥有细分类色号",
+    "tail": "正红"
+  },
+  {
+    "head": "阿玛尼400",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "阿玛尼415",
+    "relation": "属于品牌",
+    "tail": "阿玛尼"
+  },
+  {
+    "head": "阿玛尼415",
+    "relation": "拥有细分类色号",
+    "tail": "山楂红"
+  },
+  {
+    "head": "阿玛尼415",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "阿玛尼415",
+    "relation": "妆效为",
+    "tail": "玻璃唇"
+  },
+  {
+    "head": "香奈儿58",
+    "relation": "属于品牌",
+    "tail": "香奈儿"
+  },
+  {
+    "head": "香奈儿58",
+    "relation": "拥有细分类色号",
+    "tail": "玫瑰红"
+  },
+  {
+    "head": "香奈儿58",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "MAC chili",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC chili",
+    "relation": "拥有细分类色号",
+    "tail": "砖红"
+  },
+  {
+    "head": "MAC chili",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "MAC chili",
+    "relation": "适合肤色",
+    "tail": "黄黑皮"
+  },
+  {
+    "head": "MAC marrakesh",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC marrakesh",
+    "relation": "拥有细分类色号",
+    "tail": "铁锈红"
+  },
+  {
+    "head": "MAC marrakesh",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "NARS mona",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS mona",
+    "relation": "拥有细分类色号",
+    "tail": "焦糖棕"
+  },
+  {
+    "head": "NARS mona",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "YSL小金条28",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL小金条28",
+    "relation": "拥有细分类色号",
+    "tail": "玫瑰红棕"
+  },
+  {
+    "head": "YSL小金条28",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "兰蔻196",
+    "relation": "属于品牌",
+    "tail": "兰蔻"
+  },
+  {
+    "head": "兰蔻196",
+    "relation": "拥有细分类色号",
+    "tail": "枫叶红"
+  },
+  {
+    "head": "兰蔻196",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "完美日记H16",
+    "relation": "属于品牌",
+    "tail": "完美日记"
+  },
+  {
+    "head": "完美日记H16",
+    "relation": "拥有细分类色号",
+    "tail": "铁锈红"
+  },
+  {
+    "head": "完美日记H16",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "花西子C2517",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子C2517",
+    "relation": "拥有细分类色号",
+    "tail": "赤茶红棕"
+  },
+  {
+    "head": "花西子C2517",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "迪奥620",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥620",
+    "relation": "拥有细分类色号",
+    "tail": "橘棕"
+  },
+  {
+    "head": "迪奥620",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "迪奥740",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥740",
+    "relation": "拥有细分类色号",
+    "tail": "枫叶脏橘"
+  },
+  {
+    "head": "迪奥740",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "酵色507",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色507",
+    "relation": "拥有细分类色号",
+    "tail": "深焙红棕"
+  },
+  {
+    "head": "酵色507",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "MAC velvet teddy",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC velvet teddy",
+    "relation": "拥有细分类色号",
+    "tail": "浅奶茶"
+  },
+  {
+    "head": "MAC velvet teddy",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "MAC velvet teddy",
+    "relation": "适用场景",
+    "tail": "素颜"
+  },
+  {
+    "head": "NARS dolce vita",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS dolce vita",
+    "relation": "拥有细分类色号",
+    "tail": "豆沙粉"
+  },
+  {
+    "head": "NARS dolce vita",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "YSL方管13",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL方管13",
+    "relation": "拥有细分类色号",
+    "tail": "肉桂蜜桃"
+  },
+  {
+    "head": "YSL方管13",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "兰蔻274",
+    "relation": "属于品牌",
+    "tail": "兰蔻"
+  },
+  {
+    "head": "兰蔻274",
+    "relation": "拥有细分类色号",
+    "tail": "玫瑰豆沙"
+  },
+  {
+    "head": "兰蔻274",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "珂拉琪B605",
+    "relation": "属于品牌",
+    "tail": "珂拉琪"
+  },
+  {
+    "head": "珂拉琪B605",
+    "relation": "拥有细分类色号",
+    "tail": "肉桂蜜桃"
+  },
+  {
+    "head": "珂拉琪B605",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "珂拉琪B605",
+    "relation": "适用场景",
+    "tail": "通勤"
+  },
+  {
+    "head": "花西子M408",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子M408",
+    "relation": "拥有细分类色号",
+    "tail": "玫瑰豆沙"
+  },
+  {
+    "head": "花西子M408",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "迪奥520",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥520",
+    "relation": "拥有细分类色号",
+    "tail": "浪漫粉豆沙"
+  },
+  {
+    "head": "迪奥520",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "迪奥520",
+    "relation": "适用场景",
+    "tail": "通勤"
+  },
+  {
+    "head": "迪奥520",
+    "relation": "含有成分",
+    "tail": "角鲨烷"
+  },
+  {
+    "head": "酵色506",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色506",
+    "relation": "拥有细分类色号",
+    "tail": "焙茶豆沙"
+  },
+  {
+    "head": "酵色506",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "阿玛尼205",
+    "relation": "属于品牌",
+    "tail": "阿玛尼"
+  },
+  {
+    "head": "阿玛尼205",
+    "relation": "拥有细分类色号",
+    "tail": "陶土豆沙"
+  },
+  {
+    "head": "阿玛尼205",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "阿玛尼205",
+    "relation": "含有成分",
+    "tail": "玻尿酸"
+  },
+  {
+    "head": "香奈儿62",
+    "relation": "属于品牌",
+    "tail": "香奈儿"
+  },
+  {
+    "head": "香奈儿62",
+    "relation": "拥有细分类色号",
+    "tail": "肉桂奶茶"
+  },
+  {
+    "head": "香奈儿62",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "MAC667",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC667",
+    "relation": "拥有细分类色号",
+    "tail": "野莓粉"
+  },
+  {
+    "head": "MAC667",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "NARS afterglow",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS afterglow",
+    "relation": "拥有细分类色号",
+    "tail": "水光玫瑰莓"
+  },
+  {
+    "head": "NARS afterglow",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "YSL小金条35",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL小金条35",
+    "relation": "拥有细分类色号",
+    "tail": "浆果紫"
+  },
+  {
+    "head": "YSL小金条35",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "兰蔻888",
+    "relation": "属于品牌",
+    "tail": "兰蔻"
+  },
+  {
+    "head": "兰蔻888",
+    "relation": "拥有细分类色号",
+    "tail": "莓果红"
+  },
+  {
+    "head": "兰蔻888",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "珂拉琪R702",
+    "relation": "属于品牌",
+    "tail": "珂拉琪"
+  },
+  {
+    "head": "珂拉琪R702",
+    "relation": "拥有细分类色号",
+    "tail": "枣泥莓"
+  },
+  {
+    "head": "珂拉琪R702",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "纪梵希N306",
+    "relation": "属于品牌",
+    "tail": "纪梵希"
+  },
+  {
+    "head": "纪梵希N306",
+    "relation": "拥有细分类色号",
+    "tail": "番茄莓红"
+  },
+  {
+    "head": "纪梵希N306",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "纪梵希N333",
+    "relation": "属于品牌",
+    "tail": "纪梵希"
+  },
+  {
+    "head": "纪梵希N333",
+    "relation": "拥有细分类色号",
+    "tail": "珊瑚莓"
+  },
+  {
+    "head": "纪梵希N333",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "纪梵希N37",
+    "relation": "属于品牌",
+    "tail": "纪梵希"
+  },
+  {
+    "head": "纪梵希N37",
+    "relation": "拥有细分类色号",
+    "tail": "梅子色"
+  },
+  {
+    "head": "纪梵希N37",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "纪梵希N37",
+    "relation": "适合肤色",
+    "tail": "冷白皮"
+  },
+  {
+    "head": "花西子L103",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子L103",
+    "relation": "拥有细分类色号",
+    "tail": "红莓"
+  },
+  {
+    "head": "花西子L103",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "酵色520",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色520",
+    "relation": "拥有细分类色号",
+    "tail": "桃莓奶冻"
+  },
+  {
+    "head": "酵色520",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "MAC675",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC675",
+    "relation": "拥有细分类色号",
+    "tail": "大橘"
+  },
+  {
+    "head": "MAC675",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "NARS morocco",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS morocco",
+    "relation": "拥有细分类色号",
+    "tail": "南瓜橘"
+  },
+  {
+    "head": "NARS morocco",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "YSL圆管12",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL圆管12",
+    "relation": "拥有细分类色号",
+    "tail": "水光橘"
+  },
+  {
+    "head": "YSL圆管12",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "YSL圆管12",
+    "relation": "适用场景",
+    "tail": "约会拍照"
+  },
+  {
+    "head": "YSL圆管12",
+    "relation": "妆效为",
+    "tail": "玻璃唇"
+  },
+  {
+    "head": "YSL方管1966",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL方管1966",
+    "relation": "拥有细分类色号",
+    "tail": "复古红橘"
+  },
+  {
+    "head": "YSL方管1966",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "珂拉琪O611",
+    "relation": "属于品牌",
+    "tail": "珂拉琪"
+  },
+  {
+    "head": "珂拉琪O611",
+    "relation": "拥有细分类色号",
+    "tail": "枫糖姜橘"
+  },
+  {
+    "head": "珂拉琪O611",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "珂拉琪O611",
+    "relation": "含有成分",
+    "tail": "维生素E"
+  },
+  {
+    "head": "珂拉琪R608",
+    "relation": "属于品牌",
+    "tail": "珂拉琪"
+  },
+  {
+    "head": "珂拉琪R608",
+    "relation": "拥有细分类色号",
+    "tail": "焦糖橘棕"
+  },
+  {
+    "head": "珂拉琪R608",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "珂拉琪R608",
+    "relation": "适合肤色",
+    "tail": "黄一白"
+  },
+  {
+    "head": "花西子M214",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子M214",
+    "relation": "拥有细分类色号",
+    "tail": "秋砂橘"
+  },
+  {
+    "head": "花西子M214",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "迪奥080",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥080",
+    "relation": "拥有细分类色号",
+    "tail": "微笑正橘"
+  },
+  {
+    "head": "迪奥080",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "酵色08",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色08",
+    "relation": "拥有细分类色号",
+    "tail": "焦糖奶茶橘"
+  },
+  {
+    "head": "酵色08",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "属于品牌",
+    "tail": "阿玛尼"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "拥有细分类色号",
+    "tail": "烂番茄"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "适合肤色",
+    "tail": "黄一白"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "适用场景",
+    "tail": "重要晚宴"
+  },
+  {
+    "head": "阿玛尼405",
+    "relation": "妆效为",
+    "tail": "持久"
+  },
+  {
+    "head": "MAC mocha",
+    "relation": "属于品牌",
+    "tail": "MAC"
+  },
+  {
+    "head": "MAC mocha",
+    "relation": "拥有细分类色号",
+    "tail": "浅奶茶裸"
+  },
+  {
+    "head": "MAC mocha",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "NARS jane",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS jane",
+    "relation": "拥有细分类色号",
+    "tail": "杏仁裸"
+  },
+  {
+    "head": "NARS jane",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "NARS jane",
+    "relation": "含有成分",
+    "tail": "乳木果油"
+  },
+  {
+    "head": "NARS turkish delight",
+    "relation": "属于品牌",
+    "tail": "NARS"
+  },
+  {
+    "head": "NARS turkish delight",
+    "relation": "拥有细分类色号",
+    "tail": "裸粉"
+  },
+  {
+    "head": "NARS turkish delight",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "YSL方管23",
+    "relation": "属于品牌",
+    "tail": "YSL"
+  },
+  {
+    "head": "YSL方管23",
+    "relation": "拥有细分类色号",
+    "tail": "珊瑚裸橘"
+  },
+  {
+    "head": "YSL方管23",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "兰蔻264",
+    "relation": "属于品牌",
+    "tail": "兰蔻"
+  },
+  {
+    "head": "兰蔻264",
+    "relation": "拥有细分类色号",
+    "tail": "裸玫瑰"
+  },
+  {
+    "head": "兰蔻264",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "珂拉琪B705",
+    "relation": "属于品牌",
+    "tail": "珂拉琪"
+  },
+  {
+    "head": "珂拉琪B705",
+    "relation": "拥有细分类色号",
+    "tail": "葡萄裸紫"
+  },
+  {
+    "head": "珂拉琪B705",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "纪梵希N05",
+    "relation": "属于品牌",
+    "tail": "纪梵希"
+  },
+  {
+    "head": "纪梵希N05",
+    "relation": "拥有细分类色号",
+    "tail": "芥末裸橘"
+  },
+  {
+    "head": "纪梵希N05",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "花西子L501",
+    "relation": "属于品牌",
+    "tail": "花西子"
+  },
+  {
+    "head": "花西子L501",
+    "relation": "拥有细分类色号",
+    "tail": "裸藕粉"
+  },
+  {
+    "head": "花西子L501",
+    "relation": "质地为",
+    "tail": "奶油"
+  },
+  {
+    "head": "迪奥772",
+    "relation": "属于品牌",
+    "tail": "迪奥"
+  },
+  {
+    "head": "迪奥772",
+    "relation": "拥有细分类色号",
+    "tail": "脂粉裸"
+  },
+  {
+    "head": "迪奥772",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "酵色561",
+    "relation": "属于品牌",
+    "tail": "酵色"
+  },
+  {
+    "head": "酵色561",
+    "relation": "拥有细分类色号",
+    "tail": "裸米茶"
+  },
+  {
+    "head": "酵色561",
+    "relation": "质地为",
+    "tail": "丝绒"
+  },
+  {
+    "head": "02",
+    "relation": "属于品牌",
+    "tail": "AKF"
+  },
+  {
+    "head": "02",
+    "relation": "拥有细分类色号",
+    "tail": "栗子奶茶"
+  },
+  {
+    "head": "02",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "543",
+    "relation": "属于品牌",
+    "tail": "POSH PIT"
+  },
+  {
+    "head": "543",
+    "relation": "拥有细分类色号",
+    "tail": "奶茶烤栗"
+  },
+  {
+    "head": "543",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "J01",
+    "relation": "属于品牌",
+    "tail": "MISTINE"
+  },
+  {
+    "head": "J01",
+    "relation": "拥有细分类色号",
+    "tail": "奶茶裸咖"
+  },
+  {
+    "head": "J01",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "DO5",
+    "relation": "属于品牌",
+    "tail": "MISTINE"
+  },
+  {
+    "head": "DO5",
+    "relation": "拥有细分类色号",
+    "tail": "焦糖威士忌"
+  },
+  {
+    "head": "DO5",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "EM03",
+    "relation": "属于品牌",
+    "tail": "INTO YOU"
+  },
+  {
+    "head": "EM03",
+    "relation": "拥有细分类色号",
+    "tail": "焦糖茶棕"
+  },
+  {
+    "head": "EM03",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "M09",
+    "relation": "属于品牌",
+    "tail": "AKF"
+  },
+  {
+    "head": "M09",
+    "relation": "拥有细分类色号",
+    "tail": "摩卡巧克灰"
+  },
+  {
+    "head": "M09",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "01西游珊瑚",
+    "relation": "属于品牌",
+    "tail": "rom&nd"
+  },
+  {
+    "head": "01西游珊瑚",
+    "relation": "拥有细分类色号",
+    "tail": "西柚珊瑚"
+  },
+  {
+    "head": "01西游珊瑚",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "02西柚冰茶",
+    "relation": "属于品牌",
+    "tail": "peripera"
+  },
+  {
+    "head": "02西柚冰茶",
+    "relation": "拥有细分类色号",
+    "tail": "西柚冰茶"
+  },
+  {
+    "head": "02西柚冰茶",
+    "relation": "质地为",
+    "tail": "水光镜面"
+  },
+  {
+    "head": "W3",
+    "relation": "属于品牌",
+    "tail": "INTO YOU"
+  },
+  {
+    "head": "W3",
+    "relation": "拥有细分类色号",
+    "tail": "西柚荔枝饮"
+  },
+  {
+    "head": "W3",
+    "relation": "质地为",
+    "tail": "哑光"
+  },
+  {
+    "head": "南瓜橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "复古红",
+    "relation": "归属大类色系",
+    "tail": "正红色"
+  },
+  {
+    "head": "复古红橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "大橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "奶茶烤栗",
+    "relation": "归属大类色系",
+    "tail": "奶茶色"
+  },
+  {
+    "head": "奶茶裸咖",
+    "relation": "归属大类色系",
+    "tail": "奶茶色"
+  },
+  {
+    "head": "山楂红",
+    "relation": "归属大类色系",
+    "tail": "正红色"
+  },
+  {
+    "head": "微笑正橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "摩卡巧克灰",
+    "relation": "归属大类色系",
+    "tail": "焦糖色"
+  },
+  {
+    "head": "杏仁裸",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "杏桃红",
+    "relation": "归属大类色系",
+    "tail": "正红色"
+  },
+  {
+    "head": "枣泥莓",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "枫叶红",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "枫叶脏橘",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "枫糖姜橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "栗子奶茶",
+    "relation": "归属大类色系",
+    "tail": "奶茶色"
+  },
+  {
+    "head": "桃莓奶冻",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "梅子色",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "橘棕",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "正红",
+    "relation": "归属大类色系",
+    "tail": "正红色"
+  },
+  {
+    "head": "水光橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "水光玫瑰莓",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "浅奶茶",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "浅奶茶裸",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "浆果紫",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "浪漫粉豆沙",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "深焙红棕",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "烂番茄",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "焙茶豆沙",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "焦糖奶茶橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "焦糖威士忌",
+    "relation": "归属大类色系",
+    "tail": "焦糖色"
+  },
+  {
+    "head": "焦糖棕",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "焦糖橘棕",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "焦糖茶棕",
+    "relation": "归属大类色系",
+    "tail": "焦糖色"
+  },
+  {
+    "head": "玫瑰红",
+    "relation": "归属大类色系",
+    "tail": "正红色"
+  },
+  {
+    "head": "玫瑰红棕",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "玫瑰豆沙",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "珊瑚莓",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "珊瑚裸橘",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "番茄莓红",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "砖红",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "秋砂橘",
+    "relation": "归属大类色系",
+    "tail": "橘调色"
+  },
+  {
+    "head": "红莓",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "肉桂奶茶",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "肉桂蜜桃",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "脂粉裸",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "芥末裸橘",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "莓果红",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "葡萄裸紫",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "裸玫瑰",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "裸米茶",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "裸粉",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "裸藕粉",
+    "relation": "归属大类色系",
+    "tail": "裸色系"
+  },
+  {
+    "head": "西柚冰茶",
+    "relation": "归属大类色系",
+    "tail": "西柚色"
+  },
+  {
+    "head": "西柚珊瑚",
+    "relation": "归属大类色系",
+    "tail": "西柚色"
+  },
+  {
+    "head": "西柚荔枝饮",
+    "relation": "归属大类色系",
+    "tail": "西柚色"
+  },
+  {
+    "head": "豆沙粉",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "赤茶红棕",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "野莓粉",
+    "relation": "归属大类色系",
+    "tail": "莓果色"
+  },
+  {
+    "head": "铁锈红",
+    "relation": "归属大类色系",
+    "tail": "红棕色"
+  },
+  {
+    "head": "陶土豆沙",
+    "relation": "归属大类色系",
+    "tail": "豆沙色"
+  },
+  {
+    "head": "正红色",
+    "relation": "同色系风格",
+    "tail": "红棕色"
+  },
+  {
+    "head": "红棕色",
+    "relation": "同色系风格",
+    "tail": "橘调色"
+  },
+  {
+    "head": "豆沙色",
+    "relation": "同色系风格",
+    "tail": "裸色系"
+  },
+  {
+    "head": "莓果色",
+    "relation": "同色系风格",
+    "tail": "正红色"
+  },
+  {
+    "head": "橘调色",
+    "relation": "同色系风格",
+    "tail": "正红色"
+  },
+  {
+    "head": "裸色系",
+    "relation": "同色系风格",
+    "tail": "奶茶色"
+  },
+  {
+    "head": "奶茶色",
+    "relation": "同色系风格",
+    "tail": "焦糖色"
+  },
+  {
+    "head": "焦糖色",
+    "relation": "同色系风格",
+    "tail": "红棕色"
+  },
+  {
+    "head": "西柚色",
+    "relation": "同色系风格",
+    "tail": "橘调色"
+  }
+]

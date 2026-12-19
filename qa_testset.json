@@ -1,0 +1,215 @@
+[
+  {
+    "question": "找大类色系是橘调色的口红",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "YSL圆管12",
+      "YSL方管1966",
+      "珂拉琪O611",
+      "珂拉琪R608",
+      "迪奥080",
+      "阿玛尼405"
+    ]
+  },
+  {
+    "question": "番茄红所在色系下有哪些口红",
+    "hop": 3,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "YSL圆管12",
+      "珂拉琪O611",
+      "珂拉琪R608",
+      "迪奥080"
+    ]
+  },
+  {
+    "question": "正红色系有哪些口红",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "MAC ruby woo",
+      "NARS dragon girl",
+      "YSL小金条21",
+      "迪奥999",
+      "阿玛尼400",
+      "阿玛尼415"
+    ]
+  },
+  {
+    "question": "豆沙色系的口红推荐",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "MAC velvet teddy",
+      "NARS dolce vita",
+      "YSL方管13",
+      "珂拉琪B605",
+      "迪奥520",
+      "阿玛尼205"
+    ]
+  },
+  {
+    "question": "和阿玛尼405同色系的口红有哪些",
+    "hop": 4,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "YSL圆管12",
+      "珂拉琪O611",
+      "珂拉琪R608",
+      "迪奥080"
+    ]
+  },
+  {
+    "question": "梅子色所属色系的口红",
+    "hop": 3,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "珂拉琪R702",
+      "纪梵希N306",
+      "纪梵希N333"
+    ]
+  },
+  {
+    "question": "枫叶色所在色系有哪些口红",
+    "hop": 3,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "MAC chili",
+      "MAC marrakesh",
+      "NARS mona",
+      "YSL小金条28",
+      "迪奥620"
+    ]
+  },
+  {
+    "question": "莓果色系有哪些口红",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "珂拉琪R702",
+      "纪梵希N306",
+      "纪梵希N333",
+      "纪梵希N37"
+    ]
+  },
+  {
+    "question": "裸色系有哪些口红",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "NARS jane",
+      "迪奥772"
+    ]
+  },
+  {
+    "question": "红棕色系的口红有哪些",
+    "hop": 2,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "MAC chili",
+      "MAC marrakesh",
+      "NARS mona",
+      "YSL小金条28",
+      "迪奥620",
+      "迪奥740"
+    ]
+  },
+  {
+    "question": "阿玛尼红管405所在色系下有哪些口红",
+    "hop": 4,
+    "via_type": "大类色系",
+    "answer_entity_list": [
+      "YSL圆管12",
+      "珂拉琪O611",
+      "珂拉琪R608",
+      "迪奥080"
+    ]
+  },
+  {
+    "question": "阿玛尼405归属哪个大类色系",
+    "hop": 2,
+    "via_type": null,
+    "answer_entity_list": [
+      "橘调色"
+    ]
+  },
+  {
+    "question": "迪奥旗下产品归属哪些大类色系",
+    "hop": 3,
+    "via_type": null,
+    "answer_entity_list": [
+      "橘调色",
+      "正红色",
+      "红棕色",
+      "裸色系",
+      "豆沙色"
+    ]
+  },
+  {
+    "question": "丝绒质地产品归属哪些大类色系",
+    "hop": 3,
+    "via_type": null,
+    "answer_entity_list": [
+      "橘调色",
+      "正红色",
+      "莓果色",
+      "豆沙色"
+    ]
+  },
+  {
+    "question": "YSL旗下产品常见质地有哪些",
+    "hop": 2,
+    "via_type": null,
+    "answer_entity_list": [
+      "丝绒",
+      "哑光",
+      "水光镜面"
+    ]
+  },
+  {
+    "question": "橘调色的口红属于哪些品牌",
+    "hop": 3,
+    "via_type": null,
+    "answer_entity_list": [
+      "YSL",
+      "珂拉琪",
+      "迪奥",
+      "阿玛尼"
+    ]
+  },
+  {
+    "question": "含有玻尿酸成分的口红归属哪些品牌",
+    "hop": 2,
+    "via_type": null,
+    "answer_entity_list": [
+      "阿玛尼"
+    ]
+  },
+  {
+    "question": "冷白皮肤色适合的口红有哪些细分色号",
+    "hop": 2,
+    "via_type": null,
+    "answer_entity_list": [
+      "梅子色",
+      "正红"
+    ]
+  },
+  {
+    "question": "重要晚宴场景适合的口红有哪些妆效",
+    "hop": 2,
+    "via_type": null,
+    "answer_entity_list": [
+      "持久",
+      "雾面感"
+    ]
+  },
+  {
+    "question": "通勤场景适合的口红归属哪些大类色系",
+    "hop": 3,
+    "via_type": null,
+    "answer_entity_list": [
+      "豆沙色"
+    ]
+  }
+]
